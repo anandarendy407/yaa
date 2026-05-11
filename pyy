@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Frontend Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body class="bg-gray-100 py-10">
+
+  <div class="max-w-6xl mx-auto bg-white border border-gray-300 flex shadow-lg">
+
+    <!-- Sidebar -->
+    <aside class="w-64 bg-black text-white min-h-screen p-6">
+
+      <h1 class="text-2xl font-bold mb-10">
+        MyProfile
+      </h1>
+
+      <ul class="space-y-6 text-sm">
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-house"></i>
+          Dashboard
+        </li>
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-user"></i>
+          Profile
+        </li>
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-code"></i>
+          Skills
+        </li>
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-briefcase"></i>
+          Projects
+        </li>
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-calendar"></i>
+          Schedule
+        </li>
+
+        <li class="flex items-center gap-3 hover:text-blue-400 cursor-pointer">
+          <i class="fa-solid fa-image"></i>
+          Gallery
+        </li>
+
+      </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6">
+
+      <!-- Header -->
+      <div class="flex justify-between items-center mb-6">
+
+        <h2 class="text-xl font-bold">
+          Frontend Dashboard
+        </h2>
+
+        <div class="flex gap-2">
+
+          <input
+            type="text"
+            placeholder="Search"
+            class="border border-gray-300 px-3 py-2 rounded-md outline-none"
+          >
+
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">
+            Search
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- Profile Banner -->
+      <section class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl text-white text-center py-10">
+
+        <img
+          src="https://i.pravatar.cc/150?img=12"
+          alt="Profile"
+          class="w-24 h-24 rounded-full border-4 border-white mx-auto mb-4"
+        >
+
+        <h2 class="text-3xl font-semibold">
+          Andi Saputra
+        </h2>
+
+        <p class="mt-2 text-sm">
+          Frontend Developer | UI Designer
+        </p>
+
+      </section>
+
+
+      <!-- Info -->
+      <section class="grid grid-cols-2 gap-10 mt-8">
+
+        <!-- Left -->
+        <div>
+
+          <h3 class="font-bold mb-4 text-lg">
+            Informasi Pribadi
+          </h3>
+
+          <div class="space-y-4 text-sm">
+
+            <div class="flex justify-between border-b pb-2">
+              <span class="font-semibold">Email</span>
+              <span>andi@gmail.com</span>
+            </div>
+
+            <div class="flex justify-between border-b pb-2">
+              <span class="font-semibold">No HP</span>
+              <span>081234567890</span>
+            </div>
+
+            <div class="flex justify-between border-b pb-2">
+              <span class="font-semibold">Alamat</span>
+              <span>Yogyakarta</span>
+            </div>
+
+            <div class="flex justify-between border-b pb-2">
+              <span class="font-semibold">Pendidikan</span>
+              <span>S1 Informatika</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Right -->
+        <div>
+
+          <h3 class="font-bold mb-4 text-lg">
+            Tentang Saya
+          </h3>
+
+          <p class="text-sm text-gray-700 leading-7">
+            Saya adalah frontend developer yang fokus pada
+            pengembangan website modern menggunakan HTML,
+            CSS, Bootstrap, JavaScript, dan Laravel.
+          </p>
+
+          <div class="mt-5 flex gap-3">
+
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm hover:bg-blue-700">
+              Download CV
+            </button>
+
+            <button class="border border-gray-400 px-4 py-2 rounded-md text-sm hover:bg-gray-100">
+              Contact
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- Skills -->
+      <section class="mt-10">
+
+        <h3 class="text-2xl font-semibold mb-6">
+          Skills
+        </h3>
+
+        <div class="grid grid-cols-3 gap-8">
+
+          <!-- HTML -->
+          <div>
+
+            <div class="flex justify-between mb-2 text-sm font-semibold">
+              <span>HTML</span>
+              <span>90%</span>
+            </div>
+
+            <div class="w-full h-3 bg-gray-200 rounded-full overflow-hidden">
+              <div class="bg-blue-500 h-full w-[90%]"></div>
+            </div>
+
+          </div>
+
+
+          <!-- CSS -->
+          <div>
+
+            <div class="flex justify-between mb-2 text-sm font-semibold">
+              <span>CSS</span>
+              <span>80%</span>
+            </div>
+
+            <div class="w-full h-3 bg-gray-200 rounded-full overflow-hidden">
+              <div class="bg-green-500 h-full w-[80%]"></div>
+            </div>
+
+          </div>
+
+
+          <!-- JavaScript -->
+          <div>
+
+            <div class="flex justify-between mb-2 text-sm font-semibold">
+              <span>JavaScript</span>
+              <span>75%</span>
+            </div>
+
+            <div class="w-full h-3 bg-gray-200 rounded-full overflow-hidden">
+              <div class="bg-red-500 h-full w-[75%]"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- Projects -->
+      <section class="mt-10">
+
+        <h3 class="text-2xl font-semibold mb-6">
+          My Projects
+        </h3>
+
+        <div class="grid grid-cols-3 gap-6">
+
+          <!-- Card 1 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+
+            <img
+              src="https://picsum.photos/400/200?1"
+              alt="Project"
+              class="w-full h-44 object-cover"
+            >
+
+            <div class="p-4">
+
+              <h4 class="font-bold mb-2">
+                Website E-Commerce
+              </h4>
+
+              <p class="text-sm text-gray-600 mb-4">
+                Sistem penjualan online menggunakan Bootstrap.
+              </p>
+
+              <button class="bg-blue-500 text-white px-4 py-2 rounded text-sm">
+                Detail
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <!-- Card 2 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+
+            <img
+              src="https://picsum.photos/400/200?2"
+              alt="Project"
+              class="w-full h-44 object-cover"
+            >
+
+            <div class="p-4">
+
+              <h4 class="font-bold mb-2">
+                Dashboard Admin
+              </h4>
+
+              <p class="text-sm text-gray-600 mb-4">
+                Dashboard management data modern.
+              </p>
+
+              <button class="bg-green-500 text-white px-4 py-2 rounded text-sm">
+                Detail
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <!-- Card 3 -->
+          <div class="border rounded-lg overflow-hidden shadow-sm">
+
+            <img
+              src="https://picsum.photos/400/200?3"
+              alt="Project"
+              class="w-full h-44 object-cover"
+            >
+
+            <div class="p-4">
+
+              <h4 class="font-bold mb-2">
+                Company Profile
+              </h4>
+
+              <p class="text-sm text-gray-600 mb-4">
+                Website profile perusahaan modern.
+              </p>
+
+              <button class="bg-red-500 text-white px-4 py-2 rounded text-sm">
+                Detail
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- Schedule -->
+      <section class="mt-10">
+
+        <h3 class="text-2xl font-semibold mb-6">
+          Activity Schedule
+        </h3>
+
+        <table class="w-full border-collapse border border-gray-300 text-sm">
+
+          <thead>
+
+            <tr class="bg-black text-white">
+
+              <th class="border border-gray-300 px-4 py-3">
+                No
+              </th>
+
+              <th class="border border-gray-300 px-4 py-3">
+                Kegiatan
+              </th>
+
+              <th class="border border-gray-300 px-4 py-3">
+                Tanggal
+              </th>
+
+              <th class="border border-gray-300 px-4 py-3">
+                Status
+              </th>
+
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr>
+
+              <td class="border px-4 py-3 text-center">
+                1
+              </td>
+
+              <td class="border px-4 py-3">
+                Frontend Project
+              </td>
+
+              <td class="border px-4 py-3">
+                10 Mei 2026
+              </td>
+
+              <td class="border px-4 py-3 text-center">
+
+                <span class="bg-green-500 text-white px-3 py-1 rounded-full text-xs">
+                  Done
+                </span>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td class="border px-4 py-3 text-center">
+                2
+              </td>
+
+              <td class="border px-4 py-3">
+                Meeting Client
+              </td>
+
+              <td class="border px-4 py-3">
+                12 Mei 2026
+              </td>
+
+              <td class="border px-4 py-3 text-center">
+
+                <span class="bg-yellow-500 text-white px-3 py-1 rounded-full text-xs">
+                  Pending
+                </span>
+
+              </td>
+
+            </tr>
+
+
+            <tr>
+
+              <td class="border px-4 py-3 text-center">
+                3
+              </td>
+
+              <td class="border px-4 py-3">
+                Deploy Website
+              </td>
+
+              <td class="border px-4 py-3">
+                15 Mei 2026
+              </td>
+
+              <td class="border px-4 py-3 text-center">
+
+                <span class="bg-red-500 text-white px-3 py-1 rounded-full text-xs">
+                  Working
+                </span>
+
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </section>
+
+
+      <!-- Footer -->
+      <footer class="bg-black text-white text-center py-4 mt-10 text-sm">
+
+        © 2026 Frontend Dashboard. All rights reserved
+
+      </footer>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
